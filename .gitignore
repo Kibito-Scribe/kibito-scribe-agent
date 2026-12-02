@@ -1,0 +1,12 @@
+cd ~/www/kibito-scribe
+for d in kibito-scribe-agent kibito-scribe-api; do
+cat > $d/.gitignore <<'EOF'
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.env
+.pytest_cache/
+.ruff_cache/
+EOF
+done
